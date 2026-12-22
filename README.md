@@ -5,4 +5,4 @@ Quick refrences notes for pandas DataFrames.
 - [cleanig data](docs/cleaning.md)
 
 
-examples:  `examples/snppets.py`
+examples:  `examples/snippets.py`
